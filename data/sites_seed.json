@@ -1,0 +1,28 @@
+[
+  {
+    "id": "grand_bassam",
+    "name": "Quartier historique de Grand-Bassam",
+    "city": "Grand-Bassam",
+    "lat": 5.2031,
+    "lng": -3.7380,
+    "tags": ["histoire", "unesco", "colonial"],
+    "storyWeight": 0.95,
+    "spiritualWeight": 0.40,
+    "artisanatWeight": 0.55,
+    "natureWeight": 0.35,
+    "popularity": 0.92
+  },
+  {
+    "id": "basilique_yamoussoukro",
+    "name": "Basilique Notre-Dame de la Paix",
+    "city": "Yamoussoukro",
+    "lat": 6.8097,
+    "lng": -5.2728,
+    "tags": ["spiritualite", "monument", "architecture"],
+    "storyWeight": 0.70,
+    "spiritualWeight": 0.96,
+    "artisanatWeight": 0.30,
+    "natureWeight": 0.25,
+    "popularity": 0.91
+  }
+]
